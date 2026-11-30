@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://frontend-ui-components-assignment.vercel.app/sitemap.xml
